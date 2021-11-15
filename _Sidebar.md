@@ -1,4 +1,3 @@
-# Week 1
 ### Logboek elke dag
 * [Logboek](https://github.com/Daan-Zwarthoed/frontend-data/wiki/Logboek)
 
