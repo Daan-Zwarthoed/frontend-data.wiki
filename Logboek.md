@@ -15,5 +15,12 @@
 
 ### Donderdag 11 november
 * Opzetje gemaakt voor de documentatie (Ja had ik eerder aan moeten beginnen mb)
+
+### Vrijdag 12 november
+* Ik had hier geprobeerd om mijn hele chart om te zetten naar d3 aangezien ik anders geen update en exit had. Dit bleek na veel moeite niet te kunnen.
+
+### Maandag 15 november
+* Functionaliteit toegevoegd dat je landen kan verwijderen als je op ze klikt met update() en exit() (Moet toch op een manier voldoen aan de eisen 😄)
 * Opschoning van de code 
+* Gewerkt aan de documentatie
 
