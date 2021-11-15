@@ -4,9 +4,24 @@
 ### Concept 
 * [Concept](https://github.com/Daan-Zwarthoed/frontend-data/wiki/concept)
 
-### main.js
+### main functions and event listeners
 * [functies](https://github.com/Daan-Zwarthoed/frontend-data/wiki/functies)
 * [event listeners](https://github.com/Daan-Zwarthoed/frontend-data/wiki/event-listeners)
+
+### Slopechart functions
+* [makeSlopeChart](https://github.com/Daan-Zwarthoed/frontend-data/wiki/makeSlopeChart)
+* [filterSlopeChartData](https://github.com/Daan-Zwarthoed/frontend-data/wiki/filterSlopeChartData)
+* [plotSlopeChart](https://github.com/Daan-Zwarthoed/frontend-data/wiki/plotSlopeChart)
+* [addIdPerElement](https://github.com/Daan-Zwarthoed/frontend-data/wiki/addIdPerElement)
+
+### Worldmap functions
+* [makeWorldMap](https://github.com/Daan-Zwarthoed/frontend-data/wiki/makeWorldMap)
+* [removeCountry](https://github.com/Daan-Zwarthoed/frontend-data/wiki/removeCountry)
+
+### Fetches functions
+* [getPopularTracksAndArtistsCountryAndWorld](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
+* [cleanDataArray](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
+* [mapCountryName](https://github.com/Daan-Zwarthoed/frontend-data/wiki/mapCountryName)
 
 # Reflectie
 * [Reflectie](https://github.com/Daan-Zwarthoed/frontend-data/wiki/reflectie)
