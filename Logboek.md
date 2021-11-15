@@ -21,6 +21,7 @@
 
 ### Maandag 15 november
 * Functionaliteit toegevoegd dat je landen kan verwijderen als je op ze klikt met update() en exit() (Moet toch op een manier voldoen aan de eisen 😄)
-* Opschoning van de code 
+* De countries omgezet naar de naam die wel werkt met de last.fm API
+* Enorme opschoning van de code
 * Gewerkt aan de documentatie
 
