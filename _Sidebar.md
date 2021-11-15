@@ -4,5 +4,8 @@
 ### Concept 
 * [Concept](https://github.com/Daan-Zwarthoed/frontend-data/wiki/concept)
 
+### main.js
+[event listeners](https://github.com/Daan-Zwarthoed/frontend-data/wiki/event-listeners)
+
 # Reflectie
 * [Reflectie](https://github.com/Daan-Zwarthoed/frontend-data/wiki/reflectie)
