@@ -21,7 +21,7 @@
 ### Fetches functions
 * [getPopularTracksAndArtistsCountryAndWorld](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
 * [cleanDataArray](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
-* [mapCountryName](https://github.com/Daan-Zwarthoed/frontend-data/wiki/mapCountryName)
+* [correctCountryName](https://github.com/Daan-Zwarthoed/frontend-data/wiki/correctCountryName)
 
 # Reflectie
 * [Reflectie](https://github.com/Daan-Zwarthoed/frontend-data/wiki/reflectie)
