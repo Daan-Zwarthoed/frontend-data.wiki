@@ -2,7 +2,7 @@
 * [Logboek](https://github.com/Daan-Zwarthoed/frontend-data/wiki/Logboek)
 
 ### Concept 
-* [Concept week 1](https://github.com/Daan-Zwarthoed/frontend-data/wiki/concept-week-1)
+* [Concept](https://github.com/Daan-Zwarthoed/frontend-data/wiki/concept)
 
 # Reflectie
 * [Reflectie](https://github.com/Daan-Zwarthoed/frontend-data/wiki/reflectie)
