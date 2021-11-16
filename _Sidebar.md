@@ -19,7 +19,7 @@
 * [removeCountry](https://github.com/Daan-Zwarthoed/frontend-data/wiki/removeCountry)
 
 ### Fetches functions
-* [getPopularTracksAndArtistsCountryAndWorld](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
+* [getPopularTracksAndArtistsCountryAndWorld](https://github.com/Daan-Zwarthoed/frontend-data/wiki/getPopularTracksAndArtistsCountryAndWorld)
 * [cleanDataArray](https://github.com/Daan-Zwarthoed/frontend-data/wiki/cleanDataArray)
 * [correctCountryName](https://github.com/Daan-Zwarthoed/frontend-data/wiki/correctCountryName)
 
