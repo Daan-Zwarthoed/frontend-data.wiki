@@ -11,4 +11,4 @@ function cleanDataArray(array, countryOrWorld) {
 }
 ```
 
-De api stuurt een hoop extra dingen mee zoals foto's van elke artiest of nummer wat ik niet nodig heb en wil hebben. Dus ik haal snel alle data door deze functie om te zorgen dat ik alleen maar het land, de positie en naam heb.
+De api stuurt een hoop extra dingen mee zoals foto's van elke artiest of nummer wat ik niet nodig heb en wil hebben. Maar niet de positie van elk nummer of artiest in de ranglijst. Dus ik maak een nieuwe array aan met het land, positie en naam van het nummer of artiest.
