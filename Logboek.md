@@ -25,3 +25,12 @@
 * Enorme opschoning van de code
 * Gewerkt aan de documentatie
 
+### Dinsdag 16 november
+* Complete wiki geschreven behalve reflectie
+
+### Woensdag 17 november
+* Absent
+
+### Donderdag 18 november
+* Spellingscheck op wiki en reflectie
+
